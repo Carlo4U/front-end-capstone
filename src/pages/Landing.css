@@ -1,0 +1,51 @@
+
+.School-name {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  margin-top: 10px;
+  flex-direction: row;
+}
+
+.llogo {
+  height: 40px;        
+  width: 40px;         
+  object-fit: contain; 
+}
+
+.logo-title{
+    font-size: 15px;
+    font-weight: bold;
+    color: #333333;
+}
+
+
+.landing-container {
+  min-height: 94vh;
+  background: linear-gradient(to bottom, #ffffff, #e6e6e6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.landing-box {
+  text-align: center;
+  padding: 20px;
+}
+
+.landing-title {
+  font-size: 48px;
+  font-weight: bold;
+  background: linear-gradient(to right, #000000, #575757);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.landing-text {
+  font-size: 20px;
+  color: #555;
+  max-width: 400px;
+  margin: 10px auto 20px auto;
+}
